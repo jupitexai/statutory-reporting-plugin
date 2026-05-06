@@ -1,0 +1,8 @@
+{
+  "name": "statutory-reporting",
+  "description": "Generate statutory financial statements from Trial Balances. Supports Ind AS (India), IFRS, Indian GAAP, and US GAAP. Classifies accounts, builds Balance Sheet, P&L, Cash Flow Statement, Changes in Equity, and Notes to Accounts following Schedule III / IAS 1 formats. Built by JupiteX Technologies — Chartered Accountants and AI architects.",
+  "version": "1.0.0",
+  "author": "JupiteX Technologies LLP",
+  "homepage": "https://finstatement.ai",
+  "license": "Apache-2.0"
+}
